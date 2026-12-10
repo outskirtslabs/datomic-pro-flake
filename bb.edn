@@ -1,7 +1,7 @@
 {:paths ["scripts"]
  :deps {outskirtslabs/bb-tasks
         {:git/url "https://github.com/outskirtslabs/bb-tasks"
-         :git/sha "6ca7e6e76acf025bf724049416231b84ab987c40"}}
+         :git/sha "ccaabcfef1a90e27dc39a0d63d2d125920c455c1"}}
  :tasks
  {:requires ([release :as release]
              [release-test :as release-test]
